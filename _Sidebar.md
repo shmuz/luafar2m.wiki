@@ -1,3 +1,4 @@
+### [Home](https://github.com/shmuz/luafar2m/wiki)
 ### Macros
 - [Common: Calc](https://github.com/shmuz/luafar2m/wiki/Common:-Calc)
 - [Common: Calendar](https://github.com/shmuz/luafar2m/wiki/Common:-Calendar)
