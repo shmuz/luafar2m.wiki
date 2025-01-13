@@ -1,0 +1,13 @@
+### Macros
+- [Common: Calc](https://github.com/shmuz/luafar2m/wiki/Common:-Calc)
+- [Common: Calendar](https://github.com/shmuz/luafar2m/wiki/Common:-Calendar)
+- [Common: Plugins control](https://github.com/shmuz/luafar2m/wiki/Common:-Plugins-control)
+- [Common: Post macro](https://github.com/shmuz/luafar2m/wiki/Common:-Post-macro)
+- [Common: test regular expressions](https://github.com/shmuz/luafar2m/wiki/Common:-test-regular-expressions)
+- [Editor: Duplicate fighter](https://github.com/shmuz/luafar2m/wiki/Editor:-Duplicate-fighter)
+- [Editor: Insert a macro template](https://github.com/shmuz/luafar2m/wiki/Editor:-Insert-a-macro-template)
+- [Editor: LuaCheck](https://github.com/shmuz/luafar2m/wiki/Editor:-LuaCheck)
+- [Editor: multi‐line typing](https://github.com/shmuz/luafar2m/wiki/Editor:-multi‐line-typing)
+- [Editor: ShellCheck](https://github.com/shmuz/luafar2m/wiki/Editor:-ShellCheck)
+- [Hex editor](https://github.com/shmuz/luafar2m/wiki/Hex-editor)
+- [Shell: Named folders](https://github.com/shmuz/luafar2m/wiki/Shell:-Named-folders)
