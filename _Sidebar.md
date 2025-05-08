@@ -12,3 +12,4 @@
 - [Editor: ShellCheck](https://github.com/shmuz/luafar2m/wiki/Editor:-ShellCheck)
 - [Hex editor](https://github.com/shmuz/luafar2m/wiki/Hex-editor)
 - [Shell: Named folders](https://github.com/shmuz/luafar2m/wiki/Shell:-Named-folders)
+- [Shell: Panel filter](https://github.com/shmuz/luafar2m/wiki/Shell:-Panel-filter)
